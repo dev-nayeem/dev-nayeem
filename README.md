@@ -153,6 +153,22 @@ I specialize in architecting multi-agent AI systems, optimizing LLM deployments,
 
 ---
 
+## 📦 Open Source
+
+### [OALP: Open Agent Logging Protocol](https://github.com/dev-nayeem/oalp)
+
+[![PyPI](https://img.shields.io/pypi/v/oalp-core)](https://pypi.org/project/oalp-core/) [![License](https://img.shields.io/badge/license-Apache--2.0-blue)](https://github.com/dev-nayeem/oalp/blob/main/LICENSE)
+
+Git for AI agent decisions: a tamper-evident, signed log of what agents decide, why, and what they do, built on MCP.
+
+```bash
+pip install oalp-core
+```
+
+📦 [PyPI](https://pypi.org/project/oalp-core/) · 💻 [GitHub](https://github.com/dev-nayeem/oalp) · 📄 [Spec](https://github.com/dev-nayeem/oalp/blob/main/SPEC.md)
+
+---
+
 ## 📫 Connect With Me
 
 - 📧 **Email:** [shaiknayeem2001@gmail.com](mailto:shaiknayeem2001@gmail.com)
