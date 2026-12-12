@@ -155,5 +155,5 @@ I specialize in architecting multi-agent AI systems, optimizing LLM deployments,
 
 ## 📫 Connect With Me
 
-- 📧 **Email:** [nayeem.ahmed.appnetwise@gmail.com](mailto:nayeem.ahmed.appnetwise@gmail.com)
+- 📧 **Email:** [shaiknayeem2001@gmail.com](mailto:shaiknayeem2001@gmail.com)
 - 💼 **LinkedIn:** [Shaik Nayeem Ahmed](https://www.linkedin.com/in/shaik-nayeem-ahmed-ba8b86b8/)
